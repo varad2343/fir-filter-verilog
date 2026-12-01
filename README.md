@@ -1,5 +1,7 @@
 # Pipelined FIR Filter in Verilog
 
+![fir-filter-verilog technical overview](docs/figure.jpg)
+
 16-tap symmetric low-pass FIR (Q15, cutoff 0.25 x Nyquist) written in Verilog-2001 and verified bit-exactly against a Python integer model.
 
 ## Architecture
